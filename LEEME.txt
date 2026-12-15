@@ -1,0 +1,21 @@
+TALLER DE TRENES · Divisibilidad para 5º de primaria
+====================================================
+
+CÓMO USARLO
+  1. Descomprime el ZIP.
+  2. Abre "index.html" con un navegador (Chrome, Edge, Firefox o Safari).
+  No hace falta instalar nada ni tener conexión a internet.
+  También puedes subir la carpeta entera a la web del centro o a un aula virtual.
+
+QUÉ HAY DENTRO
+  index.html        La página (inicio, taller y reflexiones están aquí).
+  css/estilos.css   Colores, tamaños y aspecto.
+  js/trenes.js      Las cuentas: divisores, grupos iguales, vagones que sobran, pistas.
+  js/reflexion.js   Las preguntas de "¡Reflexionamos!" (se pueden editar los textos).
+  js/app.js         Lo que se ve y se toca: pintar, comprobar, cuaderno, preguntas.
+  img/              Icono de la aplicación.
+  fonts/            Tipos de letra (Fredoka y Atkinson Hyperlegible, licencia SIL OFL).
+
+EL TRABAJO DEL ALUMNADO
+  Se guarda solo en el navegador de ese dispositivo. Para dejarlo limpio para
+  otro alumno, pulsa "Empezar de cero" al final de la página de inicio.
